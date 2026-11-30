@@ -18,7 +18,7 @@ def user_input_features():
   return features
 df = user_input_features()
 
-fitness = pd.read_csv('Energia_eolica_ODS7.csv', encoding='latin-1')
+fitness = pd.read_csv('Energia_eolica_ODS7_2.csv', encoding='latin-1')
 fitness['Velocidad_Viento_ms'] = fitness['Velocidad_Viento_ms'].replace(np.nan, fitness['Velocidad_Viento_ms'].mean())
 fitness['Temperatura_Ambiente_C'] = fitness['Temperatura_Ambiente_C'].replace(np.nan, fitness['Temperatura_Ambiente_C'].mean())
 fitness['Eficiencia_Energetica_kWh'] = fitness['Eficiencia_Energetica_kWh'].replace(np.nan, fitness['Eficiencia_Energetica_kWh'].mean())
