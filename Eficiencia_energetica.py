@@ -30,6 +30,6 @@ modelo = lr()
 modelo.fit(X, Y)
 prediction = modelo.predict(df)
 
-st.subheader('Predicción')
+st.header('Predicción')
 st.write('Eficiencia energética esperada:')
 st.write(prediction[0], 'kWh')
